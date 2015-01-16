@@ -37,4 +37,4 @@ Data analysis of two more tables of data, one large, one small. The large table 
 
 Need to parse filename and use dosimeter number as a new column, with the same dosimeter number repeated for all rows from that day and dosimeter. Then combine dosimeter/day files into a single dosimeter file. The smaller file needs to be rearranged, or [tidied](http://blog.rstudio.org/2014/07/22/introducing-tidyr/) to allow for grouping of values for plotting purposes. 
 
-Read in these data, group by time period, calculate averages, convert back into log-10 before plotting.
+Read in these dB data, group by time period (4 per day), calculate averages (converting from log then back to log after mean taken), plot scatter plots.
