@@ -24,8 +24,8 @@ Data are in separate files. Columns do not include dosimeter number. Dosimeter n
 
 ## Requirements analysis
 
-Due date: Analysis done by end of March 2015.
-Plot: Scatter plot. Curve fit?
+- Due date: Analysis done by end of March 2015.
+- Plot: Scatter plot. Curve fit?
 
 ### Determine goals
 
