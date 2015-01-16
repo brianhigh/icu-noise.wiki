@@ -8,25 +8,24 @@
 
 ## Scope definition
 
-Combine data files and do some statistics on them. produce some tables and plots for a paper.
+Combine data files and do some statistics on them. Produce some tables and plots for a research paper.
 
 ### Establish system boundaries
 
-Data plus analysis tools and outputs.
+Data plus analysis tools and outputs. One data analyst.
 
 ## Problem analysis
 
-Raw data needs processing. Concerns about which is the best tools.
+Raw data needs processing. Concerns about which are the best tools.
 
 ### Identify symptoms and causes
 
-Data are in separate files. Columns do not include dosimeter number. Dosimeter numbers are matched to room numbers in a separate file. Concern about date and time in a single column. File format is in XLS.
+Data are in separate files. Columns do not include dosimeter number. Dosimeter numbers are matched to room numbers in a separate file. Concern about date and time in a single column. File format is in XLS. Another table is small and contains data about the day's dosimeter assignments (one dosimeter per room) and a few attributes of the patient occupying the room (one patient per room).
 
 ## Requirements analysis
 
 Due date: Analysis done by end of March 2015.
-Plot: Scatter plot
-Curve fit?
+Plot: Scatter plot. Curve fit?
 
 ### Determine goals
 
@@ -34,15 +33,8 @@ See above. Also interested in learning R.
 
 ## Logical design
 
-Analysis. Read in data, group by time period, calculate averages, convert back into log-10 before plotting.
+Data analysis of two more tables of data, one large, one small. The large table contains dosimeter readings and will need to be compiled from smaller files containing in a folder structure. Files are named like: (dosimeter-number)-(date).XLS. A file per dosimeter is in each folder. There is a folder per day. 
 
-### Model relationships
+Need to parse filename and use dosimeter number as a new column, with the same dosimeter number repeated for all rows from that day and dosimeter. Then combine dosimeter/day files into a single dosimeter file. The smaller file needs to be rearranged, or [tidied](http://blog.rstudio.org/2014/07/22/introducing-tidyr/) to allow for grouping of values for plotting purposes. 
 
-Raw data files plus lookup table room number assignments for dosimeters. 1:1 relationship between dosimeter and room per day. Others?
-
-## Decision analysis
-
-
-
-### Evaluate alternatives
-
+Read in these data, group by time period, calculate averages, convert back into log-10 before plotting.
